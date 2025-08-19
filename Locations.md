@@ -1,3 +1,3 @@
 - [Sablewood](Sablewood)
 - [Hush](Hush)
-- [Shadow York](Shadow York)
+- [Shadow York](ShadowYork)
