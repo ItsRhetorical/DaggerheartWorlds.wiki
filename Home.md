@@ -10,3 +10,4 @@ Notable pages:
 - [Player Characters](Player-Characters)
 - [Non-Player Characters](Non\-Player-Characters)
 - [Locations](Locations)
+- [Story, so far](Story)
