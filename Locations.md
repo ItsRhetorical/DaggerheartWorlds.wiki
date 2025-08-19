@@ -1,3 +1,3 @@
-- [Sablewood](Locations/Sablewood)
+- [Sablewood](Sablewood)
 - Hush
 - Shadow York
