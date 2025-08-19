@@ -1,2 +1,5 @@
-- [Whitefire Arcanist](Whitefire-Arcanist)
-- [King Emris](King-Emris)
+- Locaiton [Hush](Hush)
+  - [Whitefire Arcanist](Whitefire-Arcanist) 
+  - [Elder Bren Talwick](Elder-Bren-Talwick) 
+- Location ?
+  - [King Emris](King-Emris) - Located in ?
