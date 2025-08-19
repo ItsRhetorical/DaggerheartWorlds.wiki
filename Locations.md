@@ -1,3 +1,4 @@
 - [Sablewood](Sablewood)
 - [Hush](Hush)
 - [Shadow York](ShadowYork)
+- [The Open Vale]
