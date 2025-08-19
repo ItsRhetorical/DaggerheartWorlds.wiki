@@ -7,4 +7,4 @@ This wiki stores information available to the players describing the world.
 Notable pages:
 - Player Characters
 - Non-Player Characters
-- Locations
+- [Locations](Locations)
