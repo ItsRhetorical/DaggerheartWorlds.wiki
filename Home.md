@@ -1,4 +1,4 @@
-Welcome to the SablewoodWiki wiki!
+Welcome to the Sablewood wiki!
 
 The Sablewood is a setting for a Daggerheart campaign.
 
