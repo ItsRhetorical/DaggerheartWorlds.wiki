@@ -1,1 +1,2 @@
 - [Whitefire Arcanist](Whitefire-Arcanist)
+- [King Emris](King-Emris)
