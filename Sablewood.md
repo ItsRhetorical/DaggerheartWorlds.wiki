@@ -1,8 +1,3 @@
-The [Whitefire Arcanist](People/Whitefire%20Arcanist.md) senses [The Spires](Sabelwood.md#the-spires) power fluctuating.
-The spires were placed by the forgotten gods to sooth and slow the mind of Nathalith an ancient being of growth and consumption.
-The Druid Spire Keeper Salla Myrn worships the ancient being Nathalith (unknowingly) as it represents the natural growth of the forest. Her rituals are weakening the strength of her spire, this is causing a ripple effect to weaken the surrounding spires.
-The party needs to uncover the cause (rampant forest growth on and around Salla Myrn's Spire) and decide to help her encourage the forest's growth, or find a way to stop her.
-
 ## DISTINCTIONS 
 The Sablewood is an ancient, expansive forest of trees that reach hundreds of feet into the air. Rumored to be older than the Forgotten Gods, this dense wood is widely known throughout the Mortal Realm, and many who visit are surprised to learn that the stories they believed were exaggerated legends are, in fact, stark truths. 
 ### ENDLESS VERDANCE 
