@@ -1,6 +1,6 @@
-Unique Flora: Sunfire Lily, a flower that only blooms once a year for eight days. It is harvested to make a powerful hallucinatory tea. 
+**Unique Flora:** Sunfire Lily, a flower that only blooms once a year for eight days. It is harvested to make a powerful hallucinatory tea. 
 
-Memory: The Open Vale remembers everyone who has ever entered. 
+**Memory:** The Open Vale remembers everyone who has ever entered. 
 
 A perfect clearing within the middle of the Sablewood; no one knows why the trees will not grow here. It is covered in a layer of particularly lush grass and receives complete sun, in comparison to the rest of the thick forest. This meadow is resistant to farming efforts, and those plants that manage to thrive grow in their own seasonal patterns. The Open Vale is the site of numerous spiritual rituals, performed by a variety of communities that live in and around the Sablewood. “The Meadow Demands Peace” is a common phrase, and fighting within the bounds of the Vale is punishable by banishment into the deepest wood—off path and without a map. THE MIREMIST The Open Vale seems to contain its own weather system, resulting in a perpetual fog. This mist permeates the nearby portions of the Sablewood and adds to the confusion of anyone in the area who loses their way. The fog is so thick and wet that numerous creatures that live in the Lucent River will come ashore to hunt when otherwise they would not. “When the moon is low, they dance in the miremist and are neither seen nor heard, fully in the mortal realm, nor passed into the realms beyond…” — From the Song of the Vale 
 
