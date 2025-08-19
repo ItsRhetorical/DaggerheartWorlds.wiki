@@ -1,4 +1,4 @@
-_Stern, proud, suspicious _
+_Stern, proud, suspicious_
 
 **Community & Ancestry:** Wildborne Human (he/him) 
 
