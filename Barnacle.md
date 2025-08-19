@@ -1,6 +1,16 @@
-**Class:** [Rogue](../../z_gm_daggerheart/classes/Rogue.md)
+# Character Stats
 
-**Community:** [Underborne](../../z_gm_daggerheart/communities/Underborne.md)
+**Level:** 2
 
-**Ancestry:** [Ribbet](../../z_gm_daggerheart/ancestries/Ribbet.md)
+**Class:** Rogue
 
+**Community:** Underborne
+
+**Ancestry:** Ribbet
+
+**Evasion:**
+
+**Domain Cards:**
+- One
+- Two
+- Three
