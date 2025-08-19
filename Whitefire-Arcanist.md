@@ -1,1 +1,8 @@
+## Overview
 A seven-foot mix of humanoid and firefly, the Arcanist is a faerie that moves in a combination of both very slow and suddenly jerky motions. Though her expressions are difficult to read, her emotions are very clear in her voice. She is old but spry, and she eyes the group mischieviously. “Are you the group Emeris sent from the capital? Oh my, you’re rather late aren’t you. Come in, come in.” As the Arcanist lowers her home and invites you inside, you’ll notice the treehouse is surprisingly spacious. The main room is a crowd of potion bottles, spellbooks, runes, plants, and small creatures of all kinds. But, no one could classify this place as messy. It’s clear that if anyone moved a single item even an inch, the old faerie would notice.
+
+## Demeanor
+Reading the Arcanist’s facial expressions is a challenge; her features remain inscrutable, a mask honed over centuries. However, her voice is a vivid canvas for her feelings—playful, sharp, and unmistakably mischievous. She is old, yet there is a spry energy to her, an ageless vitality that belies the countless years she has witnessed. Her eyes miss nothing, always sparkling with secrets and the promise of tricks.
+
+## Personality
+The Arcanist delights in the unexpected. She is quick-witted and enjoys keeping visitors on their toes, especially those sent by important figures like Emeris from the capital. Her sense of humor is dry, and she is prone to teasing those who enter her domain. Beneath this playful exterior, however, lies a deep well of wisdom and a fierce protectiveness for her home and the magical balance of Sablewood.
