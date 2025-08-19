@@ -1,11 +1,10 @@
 Welcome to the SablewoodWiki wiki!
 
-I'm going to test how this works.
+The Sablewood is a setting for a Daggerheart campaign.
 
-# Header
+This wiki stores information available to the players describing the world.
 
-text
-
-## sub header
-
-**bold Text**
+Notable pages:
+- Player Characters
+- Non-Player Characters
+- Locations
