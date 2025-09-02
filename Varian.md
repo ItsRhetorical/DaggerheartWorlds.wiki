@@ -11,9 +11,13 @@
 **Evasion:**
 
 **Domain Cards:**
-- One
-- Two
-- Three
+Wildborne
+Wayfinder
+
+- Bone - 1 - Untouchable
+- Sage - 1 - Vicious Entangle
+- Sage - 2 - Conjure Swarm
+- Sage - 3 - Towering Stalk
 
 # Description
 What do they look like? Remember Lion-O from Thundercats? Basically a non-Afro version of him.
