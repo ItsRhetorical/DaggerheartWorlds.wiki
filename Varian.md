@@ -1,6 +1,6 @@
 # Character Stats
 
-**Level:** 2
+**Level:** 3
 
 **Class:** Ranger
 
@@ -8,11 +8,11 @@
 
 **Ancestry:** Katari
 
-**Evasion:**
+**Evasion / Armor:** 14 / 3 
 
 **Domain Cards:**
-Wildborne
-Wayfinder
+
+Wayfinder (Ranger)
 
 - Bone - 1 - Untouchable
 - Sage - 1 - Vicious Entangle
