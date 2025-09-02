@@ -11,9 +11,11 @@
 **Evasion:**
 
 **Domain Cards:**
-- One
-- Two
-- Three
+- Stalwart
+- Bare Bones
+- Whirlwind
+- Versatile Fighter 
+- I am Your Shield
 
 # Description
 What do they look like?
