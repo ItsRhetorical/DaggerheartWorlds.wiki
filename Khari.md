@@ -28,4 +28,4 @@ How do they operate?
 Connections with other characters (PC or NPC)
 
 # Background
-Khari's tribe was fractured in his youth, causing the young giant to grow up apart from his roots. All he remembers of his nomadic people is returning to camp one afternoon following a hunting expedition and witnessing structures and bodies ablaze with an unknown symbol etched into the earth outside the central gathering hall. He wants answers. Were there survivors? Who committed this atrocity? And if he finds out, is he strong enough to enact justice for his people?
+The son of the chief, Khari recently left home seeking to prove himself worthy of taking the mantle of leadership from his father. As is customary among giant clans, that title is passed when the eldest heir produces a feat worthy of honor and returns home with a trophy of their conquest. From dragon tails to titles for distant lands, one dares not return unless they're certain they've achieved something that will make their ancestors proud. Khari is on his quest.
