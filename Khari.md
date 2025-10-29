@@ -8,7 +8,7 @@
 
 **Ancestry:** Giant
 
-**Evasion:**
+**Evasion:** 8
 
 **Domain Cards:**
 - Stalwart
