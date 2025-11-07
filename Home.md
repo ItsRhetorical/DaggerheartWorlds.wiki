@@ -11,3 +11,4 @@ Notable pages:
 - [Non-Player Characters](Non\-Player-Characters)
 - [Locations](Locations)
 - [Story, so far](Story)
+- [Factions](Factions)
