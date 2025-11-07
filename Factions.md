@@ -1,4 +1,5 @@
-## Perseccon Crown (Regency & Seat) — Tags: Noble, Bureaucracy, Colonial, Trade
+## Perseccon Crown (Regency & Seat) 
+— Tags: Noble, Bureaucracy, Colonial, Trade
 - Tier: Major
 - Problem: King incapacitated; regency fragmented; colonial authority slipping; piracy erodes tariffs.
 - Objective: Stabilize succession while reasserting direct control over colonies and shipping routes.
@@ -12,7 +13,8 @@
   - Shadow York - Unfriendly
   - Crimson Cloud - Enemies
 
-## Church of Dio — Tags: Faith, Noble
+## Church of Dio 
+— Tags: Faith, Noble
 - Tier: Major
 - Problem: Divided loyalties; regional sermons conflict; posture varies by city.
 - Objective: Maintain moral authority over succession & prevent secular capture.
@@ -25,7 +27,8 @@
   - Shadow York - Unfriendly
   - Crimson Cloud - Enemies
 
-## Duke of Rye (Industrial Nobility) — Tags: Noble, Industry
+## Duke of Rye (Industrial Nobility) 
+— Tags: Noble, Industry
 - Tier: Major
 - Problem: Succession war after Duke’s death; fragmented leadership.
 - Objective: Limit crown authority over the lower continent & protect industrial autonomy.
@@ -38,7 +41,8 @@
   - Shadow York - Neutral
   - Crimson Cloud - Unfriendly
 
-## Baron of Chianti City (de Lemoncello) — Tags: Noble, Finance
+## Baron of Chianti City (de Lemoncello) 
+— Tags: Noble, Finance
 - Tier: Major
 - Problem: Legitimacy questioned among citizens & rival claimants.
 - Objective: Secure Regeon region and reinforce dynastic credibility.
@@ -51,7 +55,8 @@
   - Shadow York - Neutral
   - Crimson Cloud - Unfriendly
 
-## Baron of Balamar (della Sambuca) — Tags: Crime, Noble
+## Baron of Balamar (della Sambuca) 
+— Tags: Crime, Noble
 - Tier: Major
 - Problem: Organized crime network expanding under noble veneer.
 - Objective: Seize Regeon region and legitimize holdings.
@@ -64,7 +69,8 @@
   - Shadow York - Unfriendly
   - Crimson Cloud - Allies
 
-## Baron of Shadow York — Tags: Arcane, Debt
+## Baron of Shadow York 
+— Tags: Arcane, Debt
 - Tier: Minor
 - Problem: Baron in massive gambling debt; arcane faculty strained.
 - Objective: Clear debts & elevate arcane relevance in succession councils.
@@ -77,7 +83,8 @@
   - Balamar - Unfriendly
   - Crimson Cloud - Unfriendly
 
-## Crimson Cloud — Tags: Pirate, Airship
+## Crimson Cloud 
+— Tags: Pirate, Airship
 - Tier: Minor
 - Problem: Operating outside law; increased patrols threaten bases.
 - Objective: Maintain control of shipping routes & expand covert protection racket.

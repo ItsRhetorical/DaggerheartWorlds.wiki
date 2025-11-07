@@ -1,5 +1,10 @@
-- Locaiton [Hush](Hush)
-  - [Whitefire Arcanist](Whitefire-Arcanist) 
-  - [Elder Bren Talwick](Elder-Bren-Talwick) 
-- Location ?
-  - [King Emris](King-Emris) - Located in ?
+- [Whitefire Arcanist](Whitefire-Arcanist) [Hush](Hush)
+- [Elder Bren Talwick](Elder-Bren-Talwick) [Hush](Hush)
+- King? Perseccon
+- Duke? Rye
+- Baron de Lemoncello? Chianti City
+- Baroness de Lemoncello? Chianti City
+- Baron della Sambuca Balamar
+- Church of Dio?
+- [Sir Emris](Sir-Emris)  Shadow York  Appointed by the King for the well keeping of Shadow York (Marlow works for this person and the party did their original quest) 
+- Calliope Crimson Crimson Cloud
