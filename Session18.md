@@ -79,7 +79,7 @@ What claims to be Light stands unbalanced, no mortal courage alone shall challen
 To mend the world and end the blight, gods and champions must share the fight.
 ```
 
-We called Elowen again to warn her, to explain as best we could what we had learned and what we were planning, to wake the god swe had just silenced. She was at a party with the spire council and did not seem entirely sober. Whether from drink, exhaustion, or disbelief, she did not really grasp the urgency. I could hardly blame her. The truth sounded insane even to me.
+We called Elowen again to warn her, to explain as best we could what we had learned and what we were planning, to wake the gods we had just silenced. She was at a party with the spire council and did not seem entirely sober. Whether from drink, exhaustion, or disbelief, she did not really grasp the urgency. I could hardly blame her. The truth sounded insane even to me.
 
 So we made a decision that might damn us, if Caldris had not already done that for us.
 
