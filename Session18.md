@@ -64,6 +64,7 @@ We made camp afterward because there was little else to do. At some point Garric
 
 While we rested, a small metal-paper plane found me in the dark. Karl had sent it. Inside was another piece of the prophecy, enough to make the shape of our path uglier and clearer at the same time. If the Ori meant to shackle gods, then mortals alone would not be enough to break them. We would need gods of our own. Sleeping ones. Imprisoned ones. Angry ones.
 
+```
 When the spires hold their ground, it keeps the forest tightly bound.
 When Lumeria shines with blinding might, the veil of sorrow flees the light.
 When the thirst of fire is quenched at last, destruction's shadow fades to ash.
@@ -76,6 +77,7 @@ Tried and tested the old gods choose, five champions to make them new.
 The righteous path must be broken and sleeping gods again be woken.
 What claims to be Light stands unbalanced, no mortal courage alone shall challenge it.
 To mend the world and end the blight, gods and champions must share the fight.
+```
 
 We called Elowen again to warn her, to explain as best we could what we had learned and what we were planning, to wake the god swe had just silenced. She was at a party with the spire council and did not seem entirely sober. Whether from drink, exhaustion, or disbelief, she did not really grasp the urgency. I could hardly blame her. The truth sounded insane even to me.
 
