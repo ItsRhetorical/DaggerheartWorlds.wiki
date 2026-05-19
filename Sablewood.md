@@ -30,7 +30,7 @@ The Sablewood is an ancient, expansive forest of trees that reach hundreds of fe
 - [The Open Vale](The-Open-Vale)
 - [Chianti City](Chianti-City)
 
-## [Factions](Factions)
+## [Factions](Sabelwood-Factions)
 
 ## [Story, so far](Sabelwood-Story)
 
