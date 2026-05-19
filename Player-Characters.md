@@ -1,5 +1,0 @@
-- [Barnacle](Barnacle)
-- [Garrick](Garrick)
-- [Khari](Khari)
-- [Marlowe](Marlowe)
-- [Varian](Varian)

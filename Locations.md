@@ -1,5 +1,0 @@
-- [Sablewood](Sablewood)
-- [Hush](Hush)
-- [Shadow York](Shadow-York)
-- [The Open Vale](The-Open-Vale)
-- [Chianti City](Chianti-City)

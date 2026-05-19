@@ -1,14 +1,13 @@
-Welcome to the Sablewood wiki!
+Welcome to Daggerheart Worlds.
 
-The Sablewood is a setting for a Daggerheart campaign.
+This wiki stores player-facing setting information for multiple Daggerheart campaigns.
 
-This wiki stores information available to the players describing the world.
+All information here is player accessible. Do not add player secrets.
 
-All information here is player accessible, don't add player secrets!
+## Settings
 
-Notable pages:
-- [Player Characters](Player-Characters)
-- [Non-Player Characters](Non\-Player-Characters)
-- [Locations](Locations)
-- [Story, so far](Story)
-- [Factions](Factions)
+### [Sablewood](Sablewood)
+The original forest-era campaign setting.
+
+### [Ashlight](Ashlight)
+The later age of the world, set centuries after Sablewood in an era of darkness, beacon-cities, and Emberline travel.

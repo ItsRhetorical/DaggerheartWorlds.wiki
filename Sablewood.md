@@ -1,5 +1,39 @@
 ## DISTINCTIONS 
 The Sablewood is an ancient, expansive forest of trees that reach hundreds of feet into the air. Rumored to be older than the Forgotten Gods, this dense wood is widely known throughout the Mortal Realm, and many who visit are surprised to learn that the stories they believed were exaggerated legends are, in fact, stark truths. 
+
+## Player Characters
+
+- [Barnacle](Barnacle)
+- [Garrick](Garrick)
+- [Khari](Khari)
+- [Marlowe](Marlowe)
+- [Varian](Varian)
+
+
+## Non-Player Characters
+- [Whitefire Arcanist](Whitefire-Arcanist) [Hush](Daggerheart/Hush)
+- [Elder Bren Talwick](Elder-Bren-Talwick) [Hush](Hush)
+- King? Perseccon
+- Duke? Rye
+- Baron de Lemoncello? Chianti City
+- Baroness de Lemoncello? Chianti City
+- Baron della Sambuca Balamar
+- Church of Dio?
+- [Sir Emris](Sir-Emris)  Shadow York  Appointed by the King for the well keeping of Shadow York (Marlow works for this person and the party did their original quest) 
+- Calliope Crimson Crimson Cloud
+
+
+## Locations
+- [Sablewood](Sablewood)
+- [Hush](Hush)
+- [Shadow York](Shadow-York)
+- [The Open Vale](The-Open-Vale)
+- [Chianti City](Chianti-City)
+
+## [Factions](Factions)
+
+## [Story, so far](Sabelwood-Story)
+
 ### ENDLESS VERDANCE 
 As far as the eye can see in all directions, and farther still, there is an endless verdancy. The canopy is so thick that, often, travelers cannot tell if it is day or night, and must be careful not to lose their path. Anyone that moves through the treetops could easily make it from one edge of the Sablewood to the other without touching the forest floor. The soil of the Sablewood is notoriously dark and fertile, and though it is a dangerous place, it is the welcome home of a number of communities and creatures. 
 **You might find**: 
