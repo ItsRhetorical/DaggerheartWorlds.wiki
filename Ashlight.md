@@ -1,6 +1,6 @@
 # Ashlight
 
-[Setting](Ashlight-Setting)
+[[Ashlight-Setting]](Setting)
 
 
 ## Player Characters
@@ -12,3 +12,6 @@
 ## Non-player Characters
 - [[Lyra Venn]]
 - [[Mara Quill]]
+
+## Locations
+- [[Whicker]]
