@@ -10,4 +10,4 @@ Linecarts are not pulled by domesticated animals. The Embercore’s pulse, the g
 Instead, linecarts are drawn by their own crews using harness bars, brake-levers, and guide-yokes. The cart’s machinery can assist the pull, but it does not truly drive itself.
 A careless crew can still lose control, and no one wants a runaway linecart damaging its Embercore miles from an Ashheart.
 
-![[Embercore Linecart.png]]
+[[Embercore Linecart.png]]
