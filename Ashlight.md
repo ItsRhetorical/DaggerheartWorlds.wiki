@@ -1,6 +1,6 @@
 # Ashlight
 
-[Ashlight-Setting](Setting)
+[Setting](Ashlight-Setting)
 
 
 ## Player Characters
