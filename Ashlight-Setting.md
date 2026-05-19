@@ -21,4 +21,4 @@ The player characters are members of the Emberline. Their work involves guiding 
 The Emberline uses smaller mobile beacon devices called **[[Embercore]]s** to power beacon-carts. These carts create enough light to travel safely between Ashheart cities, though the protection is limited and must be carefully managed.
 
 ## Bright Twine
-[Brighttwine](Bright Twine) is the fuel source for all machinery in this world the only condensed form of power strong enough to produce lasting bright light and stable enough for daily use.
+[Bright Twine](Brighttwine) is the fuel source for all machinery in this world the only condensed form of power strong enough to produce lasting bright light and stable enough for daily use.
