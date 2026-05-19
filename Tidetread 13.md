@@ -2,8 +2,7 @@
 
 Player: Matt
 
-Class: Druid
-
-Ancestry: Clank
-
-Community: 
+## Lineage
+- Class: Druid
+- Ancestry: Clank
+- Community: 

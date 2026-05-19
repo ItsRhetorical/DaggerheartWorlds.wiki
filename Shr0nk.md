@@ -2,8 +2,8 @@
 
 Player: Mike
 
-Class: Brawler
 
-Ancestry: Clank
-
-Community: 
+## Lineage
+- Class: Brawler
+- Ancestry: Clank
+- Community: 

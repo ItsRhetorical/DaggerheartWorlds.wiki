@@ -2,9 +2,8 @@
 
 Player: Eric
 
-Class: Wizard
-
-Ancestry: Clank
-
-Community: 
+## Lineage
+- Class: Wizard
+- Ancestry: Clank
+- Community: 
 

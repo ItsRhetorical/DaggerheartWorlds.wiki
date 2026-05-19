@@ -2,8 +2,7 @@
 
 Player: Frank
 
-Class: Seraph
-
-Ancestry: Clank
-
-Community: Orderborne
+## Lineage
+- Class: Seraph
+- Ancestry: Clank
+- Community: Orderborne
