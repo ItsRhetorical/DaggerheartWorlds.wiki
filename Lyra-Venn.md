@@ -3,6 +3,7 @@
 ## Lineage
 - Ancestry: Human
 - Community: Orderborne
+- Faction: [[Emberline Guild]]
 
 ## Background
 - Raised in the Emberline Dispatch office where her father was the Dispatch Marshal. 
