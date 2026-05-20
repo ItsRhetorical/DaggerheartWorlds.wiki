@@ -15,3 +15,7 @@
 
 ## Locations
 - [[Whicker]]
+
+## Factions
+
+- [[Emberline Guild]]
