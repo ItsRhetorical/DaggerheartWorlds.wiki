@@ -3,6 +3,7 @@
 ## Lineage
 - Ancestry: Firbolg
 - Community: Wanderborne
+- Faction: [[Emberline Guild]]
 
 ## Role
 - Leader of the Raging bulls cre based in Whicker
