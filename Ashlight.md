@@ -17,5 +17,5 @@
 - [[Whicker]]
 
 ## Factions
-
 - [[Emberline Guild]]
+- [[Valenza Clan]]
