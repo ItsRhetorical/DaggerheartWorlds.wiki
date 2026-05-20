@@ -5,7 +5,7 @@
 
 ## Player Characters
 - [[Raven-7]]
-- [[Visture Alpha]]
+- [[Visture-ā]]
 - [[Shr0nk]]
 - [[Tidetread 13]]
 
