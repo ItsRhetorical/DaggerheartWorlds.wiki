@@ -9,7 +9,7 @@ At present, there are 25 crews operating via a sending stone dispatch system.
 ## Notable Members
 [[Mara Quill]] - Raging Bulls Crew Leader
 
-[[Lyra Venn]] - Whicker Dispatch Dispatch
+[[Lyra Venn]] - Whicker Dispatch Marshal
 
 ## Ranks
 [[EmbelineRankSimple.png]]
