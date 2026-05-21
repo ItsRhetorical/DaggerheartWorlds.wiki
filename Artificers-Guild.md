@@ -14,4 +14,4 @@ The Artificers guild is one of the most respected and prestigious of the artisan
 -Elixaris
 
 
-![[Artificers-Guild-Crest.png]]
+[[Artificers-Guild-Crest.png]]
