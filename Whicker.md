@@ -4,4 +4,4 @@ Medium sized city known for its production of **wickreed** and the factory that 
 Recently the city has reduced light output from the Ashheart, the decision was unpopular as it displaced many people.
 
 
-Currently run by the (inner-city) shipping and farming family "Velenza"
+Currently run by the (inner-city) shipping and farming family [[Velenza-Clan]]
