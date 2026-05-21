@@ -19,3 +19,4 @@
 ## Factions
 - [[Emberline Guild]]
 - [[Valenza Clan]]
+- [[Artificers Guild]]
