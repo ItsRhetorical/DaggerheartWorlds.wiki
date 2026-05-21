@@ -11,4 +11,6 @@ The Valenza Clan is a prominent family whose family seat is located in [[Whicker
 
 ## Prominent Family Members
 -[[Veyran Valenza]] - an up and coming scion of the family
+
 -[[Beldena Valenza]] - an aging matriarch with an acerbic wit
+
