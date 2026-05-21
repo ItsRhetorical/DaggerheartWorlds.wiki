@@ -10,5 +10,5 @@
 The Valenza Clan is a prominent family whose family seat is located in [[Whicker]].  Known for their prominence in politics, they are not above dabbling in trade and consider it an honor for their scions to adopt a trade when they are young. The family has a reputation, deserved or not, of being rather ruthless and cunning.
 
 ## Prominent Family Members
-[[Veyran Valenza]] - an up and coming scion of the family
-[[Beldena Valenza]] - an aging matriarch with an acerbic wit
+-[[Veyran Valenza]] - an up and coming scion of the family
+-[[Beldena Valenza]] - an aging matriarch with an acerbic wit
