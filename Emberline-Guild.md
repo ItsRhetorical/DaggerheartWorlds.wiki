@@ -7,8 +7,11 @@ Their power and influence are a delicate balance, cities know that they must tre
 At present, there are 25 crews operating via a sending stone dispatch system.
 
 ## Notable Members
-[[Mara Quill]] - Whicker
+[[Mara Quill]] - Raging Bulls Crew Leader
 
-[[Lyra Venn]] - Whicker
+[[Lyra Venn]] - Whicker Dispatch Dispatch
+
+## Ranks
+[[EmbelineRankSimple.png]]
 
 
