@@ -30,8 +30,8 @@ When a PC makes an action roll that meaningfully helps the journey, advances the
 
 ***Burn Brighttwine - Passive:*** Before a PC makes a travel action roll, they may burn extra Brighttwine through the Linecart to roll with advantage.
 Describe how the extra fuel is being used: flaring the beacon-lamp, overfeeding the Embercore, powering assist wheels, forcing heat through frozen lines, burning through fog, boosting a winch, or pushing the cart faster than is wise.
-* On a success, advance the **Progress Countdown** by +1 additional tick.
-* On a failure, advance the **Trouble Countdown** by +1 additional tick.
+* On a roll with hope, advance the **Progress Countdown** by +1 additional tick.
+* On a roll with fear, advance the **Trouble Countdown** by +1 additional tick.
 
 ***The Road Pushes Back - Action:*** Spend a Fear to reveal an immediate travel complication. 
 This complication does not need to stop the journey, but it should demand a choice: slow down, spend resources, risk harm, abandon something, detour, split attention, or push the Linecart harder.
