@@ -15,7 +15,7 @@ Handle it carefully.
 
 In the event of a fire:
 
-- Call **Fire!** and identify the source.
+- Call **Fire!** and identify the source.
 - If Brighttwine is unspooled, clear the area and let it burn out when possible.
 - If Brighttwine is coiled or boxed, move away immediately. Coiled Brighttwine may explode.
 - Smother small engine fires with ashcloth or sand. Do not use water on the Embercore.
