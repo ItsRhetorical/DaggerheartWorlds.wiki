@@ -6,6 +6,9 @@ Their power and influence are a delicate balance, cities know that they must tre
 
 At present, there are 25 crews operating via a sending stone dispatch system.
 
+## Field Guide
+[[Emberline-Field-Guide|Emberline Field Guide]]
+
 ## Notable Members
 [[Mara Quill]] - Raging Bulls Crew Leader
 
