@@ -35,7 +35,7 @@ Common marker meanings:
 - **Ashheart bearing**
 - **False or damaged marker suspected**
 
-[GuildFieldSymbols]
+(GuildFieldSymbols)
 
 ## 4. Darkness Protocol
 
