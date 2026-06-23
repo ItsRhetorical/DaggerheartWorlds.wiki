@@ -17,6 +17,8 @@ With perfect plans, and the muscle and building prowess of Shr0nk, the bridge wa
 
 Along the journey, they hit a warning sign and were ambushed by a vicious worm-like creature and two scorpions. Shr0nk chucked one scorpion off a cliff with a powerful push. Arc 12 dispatched of another, leaving just the worm, which has already tried to escape with Raven-7 in its clutches. The worm tried again, capturing a wolf-form T13 and dragging him away, only to lose possession of his captive when T13 assumed rat form and escaped.
 
+Raven 7 took the additional brighttwine supply, fashioned a bomb, and magically delivered it into the hole the Acid Burrower was using to pull T13 into. The explosion was effecvtive excavating a couple of feet of dirt and exposing the burrowed creature. 
+
 Further fighting continued and the worm tried to steal the rat away but T13 unleashed a mighty bite to the temple, killing the creature in thrilling fashion. Bloodied, but alive, the group headed for home base, stopping only to inspect an unexpected crater near town along the way. T13 found a not-yet-glowing stone in the hole, but nothing more. 
 
 The job done, the crew collapsed back at base ready for a nice, long rest.
