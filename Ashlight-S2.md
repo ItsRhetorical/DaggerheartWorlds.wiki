@@ -3,7 +3,7 @@ Recap by Matt
 After returning from their first assignment with a functional cart, the still yet-to-be-named crew was issued another assignment from Lyra: repair a washed out segment of road a short journey away from town. Visture-α remained at dispatch, tending to the injuries captain Mara suffered in their previous encounter with the zombies -- Lyra seemed rather upset the crew had nearly gotten one of her higher ranking attendees killed. 
 
 Lyra provided a list of guild signage they might see along the way and refreshed the team on the guild rules:
-[[Emberline-field-guide]]
+[Emberline Field Guide](Emberline-Field-Guide)
 1. Bright twine is flammable. It will burn while uncoiled but can exploded when coiled. Cutting the line can limit the damage.
 2. The cart has emergency power which lasts about one week.
 3. Don't leave the light of the cart. Don't do it. Don't do it. Don't do it.
