@@ -35,6 +35,8 @@ Common marker meanings:
 - **Ashheart bearing**
 - **False or damaged marker suspected**
 
+[GuildFieldSymbols]
+
 ## 4. Darkness Protocol
 
 The dark is not dangerous. It is unknown. Treat it with respect.
