@@ -5,10 +5,9 @@ After returning from their first assignment with a functional cart, the still ye
 Lyra provided a list of guild signage they might see along the way and refreshed the team on the guild rules:
 1. Bright twine is flammable. It will burn while uncoiled but can exploded when coiled. Cutting the line can limit the damage.
 2. The cart has emergency power which lasts about one week.
-3. The cart has a killswitch
-4. Don't leave the light of the cart. Don't do it. Don't do it. Don't do it.
-5. If the cart fails, you're in trouble.
-6. Try to save your crew.
+3. Don't leave the light of the cart. Don't do it. Don't do it. Don't do it.
+4. If the cart fails, you're in trouble.
+5. Try to save your crew.
 
 There was an extensive planning session to requisition the proper materials to engineer a mortar-based bridge solution and, with a second cart in tow full of supplies, the crew set out.
 
