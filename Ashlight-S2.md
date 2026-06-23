@@ -15,7 +15,7 @@ Steep hills and unexpected stairs made for a more difficult journey than expecte
 
 With perfect plans, and the muscle and building prowess of Shr0nk, the bridge was completed without much further fanfare. They tested its load bearing capabilities with the supply cart and, upon success, began the journey home.
 
-Along the journey, they hit a warning sign and were ambushed by a vicious work-like creature and two scorpions. Shr0nk chucked one scorpion off a cliff with a powerful push. Arc 12 dispatched of another, leaving just the worm, which has already tried to escape with Raven-7 in its clutches. The worm tried again, capturing a wolf-form T13 and dragging him away, only to lose possession of his captive when T13 assumed rat form and escaped.
+Along the journey, they hit a warning sign and were ambushed by a vicious worm-like creature and two scorpions. Shr0nk chucked one scorpion off a cliff with a powerful push. Arc 12 dispatched of another, leaving just the worm, which has already tried to escape with Raven-7 in its clutches. The worm tried again, capturing a wolf-form T13 and dragging him away, only to lose possession of his captive when T13 assumed rat form and escaped.
 
 Further fighting continued and the worm tried to steal the rat away but T13 unleashed a mighty bite to the temple, killing the creature in thrilling fashion. Bloodied, but alive, the group headed for home base, stopping only to inspect an unexpected crater near town along the way. T13 found a not-yet-glowing stone in the hole, but nothing more. 
 
