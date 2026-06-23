@@ -17,3 +17,4 @@ The Valenza Clan is a prominent family whose seat is located in [[Whicker]].  Kn
 
 -[[Beldona Valenza]] - an aging matriarch with an acerbic wit
 
+-[[Elias Valenza]] - the oldest son, heir to the family business

@@ -13,7 +13,7 @@ Brighttwine is stabilized goldpitch in a rope form. It powers the Linecart engin
 ## 2. Emergency Power Mode
 
 - EPM is a long-running **low-power survival mode** designed to keep a damaged or fuel-starved Linecart alive.
-- When engaged, the Embercore burns its reserves slowly, producing only **minimum usable light. 
+- When engaged, the Embercore burns its reserves slowly, producing only **minimum usable light**. 
 - EPM creates a small protective glow for **up to one week**.
 - EPM **cannot power other cart functions** (like self propulsion mode).
 - Staying in emergency light is not comfortable but it will buy you time.
