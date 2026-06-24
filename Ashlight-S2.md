@@ -23,3 +23,6 @@ Raven 7 took the additional brighttwine supply, fashioned a bomb, and magically 
 Further fighting continued and the worm tried to steal the rat away but T13 unleashed a mighty bite to the temple, killing the creature in thrilling fashion. Bloodied, but alive, the group headed for home base, stopping only to inspect an unexpected crater near town along the way. T13 found a not-yet-glowing stone in the hole, but nothing more. 
 
 The job done, the crew collapsed back at base ready for a nice, long rest.
+
+![TheWashBridge](TheWashBridge.png)
+![WashBridgePlaque](WashBridgePlaque.png)
