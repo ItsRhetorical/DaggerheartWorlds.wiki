@@ -23,7 +23,7 @@ The Emberline uses smaller mobile beacon devices called **[[Embercore]]s** to po
 [Bright Twine](Brighttwine) is the fuel source for all machinery in this world the only condensed form of power strong enough to produce lasting bright light and stable enough for daily use.
 
 ## Clanks
-Clanks in this age are built for specific purposes and are quite single-minded on creation. As the live they begin to gain an understanding and then later a conscience. For this reason when they reach an age of twenty years after creation they are releasedform service to live their own life. This period is mutually benificail the creator gains the service and usefulness of the Clank, the Clank has protection during its developmental phase, but ultimately is allowed a free life. There are laws around this custom, but it is also so ingrained into society that non-compliance would make someone a social pariah.
+Clanks in this age are built for specific purposes and are quite single-minded on creation. As the live they begin to gain an understanding and then later a conscience. For this reason when they reach an age of twenty years after creation they are released from service to live their own life. This period is mutually beneficial the creator gains the service and usefulness of the Clank, the Clank has protection during its developmental phase, but ultimately is allowed a free life. There are laws around this custom, but it is also so ingrained into society that non-compliance would make someone a social pariah.
 
 This period is known as **Tempering** and the time of release is known as the **Quench**. A Clank may not be trusted outside of their initial design while they are still Temering, but after the celebration of their Quench they gain an indelible blue mark.
 
