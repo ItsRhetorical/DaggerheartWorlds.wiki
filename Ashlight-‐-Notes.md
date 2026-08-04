@@ -44,7 +44,9 @@ Personnel accepted food and drink from the proprietor, Barb. Consumption produce
 
 A fortune reader identified as Marina offered mystical readings. Initial results proved favorable, granting T13 access to the Troublemaker spell and heightened Instinct while his familiar is present while Arc-12 gained bonus to finesse actions and a magical flask that provides him beneficial potions.
 
-Believing further gains possible, personnel elected to continue despite increasing risk. Subsequent readings produced severe curses. T13 lost reliable control over his shapeshifting, becoming unable to intentionally return to Clank form. Arc-12 was transformed into a vampire, requiring the blood of living creatures for sustenance. After deliberation, Arc-12 acquired a protective ward against undead effects, while T13 accepted one final reading and received enhanced Presence capabilities benefiting both himself and nearby allies.
+Believing further gains possible, personnel elected to continue despite increasing risk. Subsequent readings produced mixed results. For T13, a curse that caused him to lose reliable control over his shapeshifting, rendering him unable to intentionally return to Clank form. 
+
+By his own choice, Arc-12 was transformed into a vampire, requiring the blood of living creatures to produce memories as payment. After deliberation, Arc-12 acquired a protective ward against undead effects, while T13 accepted one final reading and received enhanced Presence capabilities benefiting both himself and nearby allies.
 
 Upon departure, personnel briefly observed an unexplained vision of a sunlit, thriving landscape before conditions immediately returned to normal. Arc-12 fed upon the previously ejected patron, marking the first manifestation of his vampiric condition, before both personnel resumed convoy operations.
 
