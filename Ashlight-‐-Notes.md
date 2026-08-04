@@ -1,19 +1,42 @@
-The crew returned to Lyra to update her about a moderately successful completion of the outstanding items on her job board. The only hiccup had been a partial payment from the city, but Lyra didn't seem too put off by the resolution, remarking that it was good to get anything back in payment on that front, considering the sizable debts owed by the city that were still outstanding.
+Attn: Lyra Venn
+Crew: Iron 5
+Assignment: Mechanicum Recovery
 
-With those tasks complete (and armed with two spools of bright twine) the team decided to do some "reconnaissance" in outlying areas of the city in the darkness before their next assignment in the morning. They found:
- - A Mandragodian Torch: A torch that gives light to only the bearer (claimed by Riven-7)
- - An Elven Spyglass: Magnifies the user's vision up to 100x (Shr0nk)
- - Dragon Dust: Combustible powder (T13)
- - An Armadillo Horn: Summons a small woodland creature who can perform a simple task
+//summary
 
-Satisfied with their finds and well rested, the team returned to base where they were handed their next assignment the following morning. Something had gone awry with a salvage mission being commissioned by the Mechanicum to the Caste Vicor. A crew had been sent to escort the guild, but none had returned on schedule. (Why was the Mechanicum salvaging an estate contested by Valley View and the Vicor Estate? That question was above the crew's paygrade, for now, at least.)
+... in two parties.
 
-The road was treacherous, and the team nearly lost the cart at one point before T13 was able to pull it safely through a sharp bend and past the rocky terrain. Upon nearing the city, a swarm of Mechanicum orb bots attacked, wounding the party, but otherwise dispatched without too much hardship.
+Visture and Riven-7 escorted the remaining members of the Mechanicum crew and their cart.
 
-The real challenges began when the team reached the castle. Shr0nk lifted the gates just enough for T13 and Visture to sneak through and open the portcullis. Once inside, they found the abandoned cart, being loosely watched by two fauns, who seemed preoccupied with some not-so-medicinal mushrooms. They were part of the displaced crew, sent to chaperon the Mechanicum expedition. Rather than assist, they pointed the team onward to the dungeons below where the rest of the crew had ventured some unknown number of days prior.
+Arc-12 and T13, healed from his serious injuries in time to assist with the journey home, transported the Iron 5 cart, carrying an incapacitated Shr0nk in the bed. 
 
-The dungeons were crawling with miniature imp-like, candle creatures, who seemed to absorb blow after blow from the party into their waxy frames. T13's cackling Hyena form was a fearsome threat, terrifying a swath of mob members away, but the power of the assault proved too much. A larger breaker pummeled him into submission, knocking him out cold.
+According to standard safety practices for multi-line cart travel, the carts traveled separately with the Mechanicum crew taking the lead in order to get the wounded expedited care. Their cart was delayed briefly by a significant storm, but they were able to find shelter amidst the downpour before continuing back to Whicker without further incident. 
 
-T13 was joined soon afterward in submission by Shr0nk, who was fully consumed into one of the monster's wax-flesh. That left Visture and Riven-7 (who had displaced of an entire mob by himself at this point) to finish the fight. They succeeded, defeating the remaining monsters quickly and efficiently.
+The trailing cart was not as fortunate. Amidst a rousing course of traveling song, the duo was not prepared for the rapidly approaching storm, which dampened the light output from the first cart, causing Visture and Riven-7 to lose sight of the first crew. They followed the strongest light they could see, which turned out to be coming from the Wandering Tavern, a bar out in the wilderness. Arc-12 and T13 opted to take shelter from the storm inside, parking their line cart next to another that appeared abandoned. 
 
-With T13 and Shr0nk fully incapacitated, Visture and Riven-7 freed the captives who had watched the fight as hostages in the back of the hall. One of the rescued men, Rivek, just so happened to have a prior relationship with Riven-7. Although the hero was unaware, Rivek blamed Riven-7 for the death of his brother. Still, they were rescued, and returned to the entry hall where the group collapsed in exhaustion, mentally preparing themselves for a long journey home.
+On approach, they noted the sign outside the bar read as follows: "No Murder, No Magic and No Singing." A human was thrown from the establishment and, upon further observation, the final rule faded away. Arc-12 hastily scrawled "Weary Travelers Welcome" in its place and went inside.
+
+Arc-12 and T13 recovered from the rain with a round of Dirty Bastard Appetizer Plate, Sword Soup and (I FORGOT THE NAME OF THE DRINK), served by Barb, the Barkeep and apparent owner of the establishment. 
+
+The appetizer plate was so filling that it granted the team +1 on action rolls and +1 evasion until their next rest. T13 had the soup, which altered his circuitry to enact the Rusty-2 debuff to attackers. On any attack by a non-magical blade, the blade itself becomes rusty. After two attacks, the blade is worthless and can deal no further damage.
+
+Arc-12's drink (BOOSTED SOMETHING).
+
+Following the completion of their meal, Marina, a wandering gypsy of sorts, offered to read their fortunes. Not wanting to be rude, the pair obliged. The first reading seemed fortuitous as T13 gained access to the Troublemaker Spell and advantage on all instinct rolls while his familiar is present. (Arc-12's FIRST BOON.)
+
+Drawn in by the blessings, they pressed their luck. The next round of mysticism delivered terrible curses. For T13, he was cursed with a shapeshifting transformation that shattered his ability to purposefully return to Clank form, instead rendering him at the hands of the fates as to what form he assumes. Arc-12 became a vampire, forced to live off the blood of others. 
+
+Following an extensive discussion about whether or not they should tempt fate again, Arc-12 acquired a portion to ward off the undead while T13 risked another reading. He was blessed with added strength on presence rolls, both for himself and his allies. 
+
+Warry of their mounting debts, the team decided to leave the bar. They opened the door to a flash of the idealized world, full of sun and flourishing life, before darkness quickly returned. Arc-12 found the human kicked out for singing asleep behind a cart and claimed his first Vampiric victim. Then they assumed both carts, setting off on a difficult journey home.
+
+Treacherous roads and a goose-bear presented challenges, but Arc-12 and T13 navigated them well enough. Arc-12 drew blood with his newly acquired fangs before T13 mauled the creature to death as a ferocious lion. It was coming out of beastform later to fix a stuck wheel that proved problematic. T13 misfired and became a Galapa instead of a Clank. Clumsily, he fixed the wheel. The remainder of the journey passed quickly as the duo arrived back in Whicker changed, but undeterred. 
+
+
+
+
+
+
+
+
+
