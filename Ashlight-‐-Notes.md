@@ -46,7 +46,9 @@ A fortune reader identified as Marina offered mystical readings. Initial results
 
 Believing further gains possible, personnel elected to continue despite increasing risk. Subsequent readings produced transformational results. For T13, revelation of uncertain identity causing control over his shapeshifting to waiver, rendering him unable to intentionally return to Clank form. Arc-12 acquired a temporary protective ward against undead effects, while T13 accepted one final reading and received enhanced Presence capabilities benefiting both himself and nearby allies.
 
-Prior to departure, personnel briefly observed an unexplained vision of a sunlit, thriving landscape before conditions immediately returned to normal. Soon after, by his own choice, Arc-12 was transformed into a vampire, requiring the blood of living creatures as payment for revelation regarding that vision of "the before times"
+Personnel attempted to settle debts but were informed their tab could only be paid in memories. During downtime, members of the party could choose to sacrifice an action to procure a memory to be given away to Barb. In an effort to reduce the bill, already at six credits, a deal was struck in which personnel would deliver a modest sized box to the mayor in return for three credits to be removed from the total debt.   
+
+Prior to departure, personnel briefly observed an unexplained vision of a sunlit, thriving landscape before conditions immediately returned to normal. Soon after, by his own choice, Arc-12 was transformed into a vampire, requiring the blood of living creatures as payment for revelation regarding that vision of "the before times".
 
 Arc-12 fed upon the previously ejected patron, marking the first manifestation of his vampiric condition, before both personnel resumed convoy operations.
 
