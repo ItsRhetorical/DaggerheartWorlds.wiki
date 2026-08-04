@@ -36,7 +36,19 @@ Treacherous roads and a goose-bear presented challenges, but Arc-12 and T13 navi
 
 
 
+Mechanicum survivors and recovered equipment were escorted toward Whicker in two carts. Visture and Riven-7 accompanied the lead cart alongside the rescued expedition, while Arc-12 and the recovered T13 transported the Iron 5 cart carrying the incapacitated Shr0nk. Per standard convoy procedure, the lead cart departed first to expedite treatment of the wounded.
 
+A severe storm separated the trailing element from the convoy after reduced visibility caused the lead cart's lanterns to disappear from sight. Following the strongest visible light, Arc-12 and T13 diverted to the Wandering Tavern to wait out the storm. An abandoned cart was observed outside. Signage posted at the entrance prohibited murder, magic, and singing; the final rule disappeared after a patron was forcibly removed from the establishment.
+
+Personnel accepted food and drink from the proprietor, Barb. Consumption produced temporary beneficial effects, including improved combat performance and enhanced evasive capability. T13 additionally acquired a magical defensive effect causing non-magical bladed weapons striking him to rapidly corrode and become ineffective. Arc-12 received a beneficial enchantment through his drink.
+
+A fortune reader identified as Marina offered mystical readings. Initial results proved favorable, granting T13 access to the Troublemaker spell and heightened Instinct while his familiar is present. Believing further gains possible, personnel elected to continue despite increasing risk. Subsequent readings produced severe curses. T13 lost reliable control over his shapeshifting, becoming unable to intentionally return to Clank form. Arc-12 was transformed into a vampire, requiring the blood of living creatures for sustenance. After deliberation, Arc-12 acquired a protective ward against undead effects, while T13 accepted one final reading and received enhanced Presence capabilities benefiting both himself and nearby allies.
+
+Upon departure, personnel briefly observed an unexplained vision of a sunlit, thriving landscape before conditions immediately returned to normal. Arc-12 fed upon the previously ejected patron, marking the first manifestation of his vampiric condition, before both personnel resumed convoy operations.
+
+Return transit remained hazardous. The unit successfully engaged and eliminated a hostile goose-bear, with Arc-12 drawing first blood before T13 neutralized the target while in Lion Beastform. Later, while attempting repairs to a disabled cart wheel, T13's curse activated upon leaving Beastform, resulting in an unintended transformation into a Galapa rather than his Clank body. Repairs were completed despite the complication.
+
+The remaining journey concluded without further incident. Arc-12 and T13 returned to Whicker with personnel and equipment intact. Both remain under the effects of persistent magical alterations acquired during the operation.
 
 
 
