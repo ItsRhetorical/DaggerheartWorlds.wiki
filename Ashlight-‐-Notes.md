@@ -2,12 +2,6 @@ Attn: Lyra Venn
 Crew: Iron 5
 Assignment: Mechanicum Recovery
 
-//summary
-
-... in two parties.
-
-This reads well. I made a few changes to keep the voice consistently like an officer filing an official report. I removed some game-mechanical wording ("bonus to finesse actions," "disadvantage on the next action of the party," etc.) in favor of language a commander might actually record, while still preserving the effects. I also tightened a few awkward phrases.
-
 Mechanicum survivors and recovered equipment were escorted toward Whicker in two carts. Visture and Riven-7 accompanied the lead cart alongside the rescued expedition, while Arc-12 and the recovered T13 transported the Iron 5 cart carrying the incapacitated Shr0nk. Per standard convoy procedure, the lead element departed first to expedite treatment of the wounded.
 
 A severe storm separated the trailing element from the convoy after deteriorating visibility obscured the lead cart's lanterns. Following the strongest visible light, Arc-12 and T13 diverted to the Wandering Tavern to seek shelter. An abandoned cart was observed outside. Signage at the entrance prohibited murder, magic, and singing; the final prohibition disappeared immediately after a patron was forcibly removed from the establishment.
