@@ -32,7 +32,7 @@ Warry of their mounting debts, the team decided to leave the bar. They opened th
 
 Treacherous roads and a goose-bear presented challenges, but Arc-12 and T13 navigated them well enough. Arc-12 drew blood with his newly acquired fangs before T13 mauled the creature to death as a ferocious lion. It was coming out of beastform later to fix a stuck wheel that proved problematic. T13 misfired and became a Galapa instead of a Clank. Clumsily, he fixed the wheel. The remainder of the journey passed quickly as the duo arrived back in Whicker changed, but undeterred. 
 
-
+//////////////////////////
 
 
 
