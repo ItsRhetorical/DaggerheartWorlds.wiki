@@ -44,13 +44,13 @@ Personnel accepted food and drink from the proprietor, Barb. Consumption produce
 
 A fortune reader identified as Marina offered mystical readings. Initial results proved favorable, granting T13 access to the Troublemaker spell and heightened Instinct while his familiar is present while Arc-12 gained bonus to finesse actions and a magical flask that provides him beneficial potions.
 
-Believing further gains possible, personnel elected to continue despite increasing risk. Subsequent readings produced mixed results. For T13, a curse that caused him to lose reliable control over his shapeshifting, rendering him unable to intentionally return to Clank form. 
+Believing further gains possible, personnel elected to continue despite increasing risk. Subsequent readings produced transformational results. For T13, revelation of uncertain identity causing control over his shapeshifting to waiver, rendering him unable to intentionally return to Clank form. Arc-12 acquired a temporary protective ward against undead effects, while T13 accepted one final reading and received enhanced Presence capabilities benefiting both himself and nearby allies.
 
-By his own choice, Arc-12 was transformed into a vampire, requiring the blood of living creatures to produce memories as payment. After deliberation, Arc-12 acquired a protective ward against undead effects, while T13 accepted one final reading and received enhanced Presence capabilities benefiting both himself and nearby allies.
+Prior to departure, personnel briefly observed an unexplained vision of a sunlit, thriving landscape before conditions immediately returned to normal. Soon after, by his own choice, Arc-12 was transformed into a vampire, requiring the blood of living creatures as payment for revelation regarding that vision of "the before times"
 
-Upon departure, personnel briefly observed an unexplained vision of a sunlit, thriving landscape before conditions immediately returned to normal. Arc-12 fed upon the previously ejected patron, marking the first manifestation of his vampiric condition, before both personnel resumed convoy operations.
+Arc-12 fed upon the previously ejected patron, marking the first manifestation of his vampiric condition, before both personnel resumed convoy operations.
 
-Return transit remained hazardous. The unit successfully engaged and eliminated a hostile goose-bear, with Arc-12 drawing first blood before T13 neutralized the target while in Lion Beastform. Later, while attempting repairs to a disabled cart wheel, T13's curse activated upon leaving Beastform, resulting in an unintended transformation into a Galapa rather than his Clank body. Repairs were completed despite the complication.
+Return transit remained hazardous. The unit successfully engaged and eliminated a hostile Fowlbear, with Arc-12 drawing first blood before T13 neutralized the target while in Lion Beastform. Later, while attempting repairs to a disabled cart wheel, T13's curse activated upon leaving Beastform, resulting in an unintended transformation into a Galapa rather than his Clank body. Repairs were completed despite the complication.
 
 The remaining journey concluded without further incident. Arc-12 and T13 returned to Whicker with personnel and equipment intact. Both remain under the effects of persistent magical alterations acquired during the operation.
 
